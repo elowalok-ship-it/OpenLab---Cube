@@ -1,2 +1,3 @@
-OpenLab Cube
-An Open Science Learning Platform developed by Anointed Innovators, Government Technical College, Ikotun.
+# Demonstration videos
+
+Add verified project materials here. Include captions, dates, test conditions and attribution. Do not upload private information or unlicensed third-party material.
